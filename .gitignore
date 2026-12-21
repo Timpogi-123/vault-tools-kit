@@ -1,0 +1,20 @@
+# Secrets and keys (never upload these)
+.env
+.env.*
+*.pem
+*.key
+settings.local.json
+
+# Obsidian per-device files
+.obsidian/workspace.json
+.obsidian/workspace-mobile.json
+.obsidian/cache
+
+# Big files GitHub refuses (over 100 MB) and junk
+*.zip
+Thumbs.db
+Desktop.ini
+
+# Tools
+Tools/backup.log
+__pycache__/
