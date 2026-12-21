@@ -1,0 +1,2 @@
+# Paste YOUR private GitHub repo URL on the next line (example: https://github.com/yourname/my-vault.git)
+# Optional line 2: your GitHub no-reply email. Optional line 3: your name for commits.
